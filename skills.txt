@@ -1,1 +1,2 @@
 Git, GitHub, HTML, CSS, and basic programming. 
+Problem solving and version control. 
