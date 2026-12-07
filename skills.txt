@@ -1,2 +1,3 @@
 Git, GitHub, HTML, CSS, and basic programming. 
 Problem solving and version control. 
+Team collaboration with Git. 
